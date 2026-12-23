@@ -1,4 +1,4 @@
-FROM denoland/deno:2.9.9
+FROM denoland/deno:2.9.10
 
 # Create the application directory
 WORKDIR /app
